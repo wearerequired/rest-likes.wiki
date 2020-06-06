@@ -14,14 +14,14 @@ add_filter( 'rest_likes.rest_likes.enabled_object_types', function( $object_type
 } );
 ```
 
-### `rest_likes.allowed_post_types` Filter
+### `rest_likes.post.allowed_post_types` Filter
 
 Allows you to filter the list of post types likes are allowed for.
 
 * **Default:** `[ 'post', 'page' ]`
 
 ```php
-add_filter( 'rest_likes.allowed_post_types', function( $post_types ) {
+add_filter( 'rest_likes.post.allowed_post_types', function( $post_types ) {
 	$post_types[] = 'foo' // Allow the 'foo' post type.
 
 	return $post_types;
